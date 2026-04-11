@@ -402,3 +402,9 @@ The current git branch is `main`.
 - 生命周期、审计、重试、追踪等能力更完善。
 
 一句话：v0 展示“能工作”的最小原理，框架级方案解决“可控、可管、可扩展”的工程问题。
+
+## 可用例子
+1. `Create a file called hello.py that prints "Hello, World!"`
+2. `List all Python files in this directory`
+3. `What is the current git branch?`
+4. `Create a directory called test_output and write 3 files in it`
