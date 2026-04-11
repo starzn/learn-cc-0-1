@@ -176,7 +176,17 @@ def agent_loop(messages: list):
                 )
                 print(f"\033[35m>命令名称：\033[0m {block.name}")
                 print(f"\033[33m>命令参数：\033[0m {block.input}")
-                print(f"\033[32m>命令输出：\033[0m {output[:200]}")
+                output_text = str(output)
+                preview_limit = 400
+                if len(output_text) > preview_limit:
+                    omitted_chars = len(output_text) - preview_limit
+                    output_preview = (
+                        f"{output_text[:preview_limit]}"
+                        f"\n...（已省略 {omitted_chars} 个字符）"
+                    )
+                else:
+                    output_preview = output_text
+                print(f"\033[32m>命令输出：\033[0m {output_preview}")
                 print()
                 results.append(
                     {"type": "tool_result", "tool_use_id": block.id, "content": output}
