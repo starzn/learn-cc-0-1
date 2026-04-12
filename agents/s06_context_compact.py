@@ -54,7 +54,7 @@ MODEL = os.environ["MODEL_ID"]
 
 SYSTEM = f"You are a coding agent at {WORKDIR}. Use tools to solve tasks."
 
-# 建议调小以测试自动压缩的功能
+# 建议调小以测试自动压缩的功能，经验值 20000
 THRESHOLD = 8000
 TRANSCRIPT_DIR = WORKDIR / ".transcripts"
 KEEP_RECENT = 3
