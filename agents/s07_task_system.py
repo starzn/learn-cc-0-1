@@ -360,6 +360,6 @@ if __name__ == "__main__":
             for block in response_content:
                 if hasattr(block, "text"):
                     print(
-                        f"\033[36m 模型最终输出：类型是{block.type}\033[0m 文本是: {block.text}"
+                        f"\033[36m 模型最终输出：\n类型是{block.type}\033[0m \n文本是: {block.text}"
                     )
         print()
