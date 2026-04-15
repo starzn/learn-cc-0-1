@@ -3,13 +3,13 @@
   "members": [
     {
       "name": "alice",
-      "role": "coder",
+      "role": "developer",
       "status": "working"
     },
     {
       "name": "bob",
-      "role": "tester",
-      "status": "working"
+      "role": "developer",
+      "status": "idle"
     }
   ]
 }
