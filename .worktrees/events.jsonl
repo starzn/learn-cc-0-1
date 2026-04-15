@@ -1,0 +1,8 @@
+{"event": "worktree.create.before", "ts": 1776263790.0410728, "task": {"id": 1}, "worktree": {"name": "auth-refactor", "base_ref": "HEAD"}}
+{"event": "worktree.create.after", "ts": 1776263790.0953221, "task": {"id": 1}, "worktree": {"name": "auth-refactor", "path": "/Users/venus/Desktop/learn-cc-0-1/.worktrees/auth-refactor", "branch": "wt/auth-refactor", "status": "active"}}
+{"event": "worktree.create.before", "ts": 1776263790.095465, "task": {"id": 2}, "worktree": {"name": "ui-login", "base_ref": "HEAD"}}
+{"event": "worktree.create.after", "ts": 1776263790.127103, "task": {"id": 2}, "worktree": {"name": "ui-login", "path": "/Users/venus/Desktop/learn-cc-0-1/.worktrees/ui-login", "branch": "wt/ui-login", "status": "active"}}
+{"event": "worktree.keep", "ts": 1776263840.215791, "task": {"id": 2}, "worktree": {"name": "ui-login", "path": "/Users/venus/Desktop/learn-cc-0-1/.worktrees/ui-login", "status": "kept"}}
+{"event": "worktree.remove.before", "ts": 1776263878.516945, "task": {"id": 1}, "worktree": {"name": "auth-refactor", "path": "/Users/venus/Desktop/learn-cc-0-1/.worktrees/auth-refactor"}}
+{"event": "task.completed", "ts": 1776263878.561614, "task": {"id": 1, "subject": "Backend Auth", "status": "completed"}, "worktree": {"name": "auth-refactor"}}
+{"event": "worktree.remove.after", "ts": 1776263878.561823, "task": {"id": 1}, "worktree": {"name": "auth-refactor", "path": "/Users/venus/Desktop/learn-cc-0-1/.worktrees/auth-refactor", "status": "removed"}}
